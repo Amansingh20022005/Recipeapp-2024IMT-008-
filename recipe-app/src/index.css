@@ -5,7 +5,7 @@ body {
 
 /* Header */
 .header {
-  background-color: #ff914d;
+  background-color:red;
   color: white;
   padding: 20px;
   text-align: center;
@@ -38,7 +38,7 @@ body {
 }
 
 .recipe-card:hover {
-  transform: scale(1.05);
+  transform: none;
 }
 
 .recipe-image {
