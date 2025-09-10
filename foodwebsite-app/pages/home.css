@@ -1,0 +1,8 @@
+.home{
+    padding: 1rem;
+}
+.card-grid{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+}
